@@ -1,8 +1,3 @@
-#Make the function/input GUI
-#Check input validity first
-#Work on the algorithm
-#If stuck reach out for help and ask prof
-
 import gradio
 import os
 
@@ -50,6 +45,33 @@ def mergeSort(arr, left, right):
         mergeSort(arr, mid + 1, right)
         merging(arr, left, mid, right)
 
+        return arr
+
+
+def check_input(input):
+  bus_stations = {}
+  for label in input:
+    station = label[0]
+    pop = label[1]
+
+    if not str(station).strip() or pop is None:
+      continue
+
+demo = gr.Interface(
+  fn=process_dataframe,
+    inputs=gr.Dataframe(
+        headers=["Word", "Number"],
+        datatype=["str", "number"],
+        type="array",
+        row_count=4,
+        col_count=(2, "fixed"),
+    ),
+    outputs=gr.JSON(label="Sorted Dictionary"),
+    examples=[
+        
+    ],
+)
+  
 
 demo.launch(
 server_name="0.0.0.0",
