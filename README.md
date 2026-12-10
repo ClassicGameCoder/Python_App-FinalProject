@@ -12,7 +12,7 @@ Aiming to sort the shuttle bus stops by estimated crowd size
 - Algorithm: Use mergesort logic to allow the app to visualize, solve, and display results.
 
 ### Flowchart
-
+<img width="960" height="720" alt="Mergesort Flowchart" src="https://github.com/user-attachments/assets/a3857b61-1e1a-4c1c-842f-fb6fedb91d73" />
 
 ### Steps to Run
 1. Divide list by 2 until 1 element remains
