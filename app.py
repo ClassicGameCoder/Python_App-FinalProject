@@ -57,7 +57,7 @@ def check_input(input):
     if not str(station).strip() or pop is None:
       continue
 
-    bus_stations[str(station).strip()] = pop
+    bus_stations[str(station).strip()] = int(pop)
 
   if len(bus_stations) == 0:
     return {"Error": "No input was given"}
