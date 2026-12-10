@@ -45,7 +45,7 @@ def mergeSort(arr, left, right):
         mergeSort(arr, mid + 1, right)
         merging(arr, left, mid, right)
 
-        return arr
+    return arr
 
 
 def check_input(input):
