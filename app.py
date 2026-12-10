@@ -65,7 +65,7 @@ def check_input(input):
   items_list = list(bus_stations.items())
   sorted_items = mergeSort(items_list, 0, len(items_list) - 1)
 
-  return dict(sorted_items)
+  return [[station, pop] for station, pop in sorted_items]
 
 demo = gr.Interface(
   fn=check_input,
