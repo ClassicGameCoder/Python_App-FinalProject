@@ -23,4 +23,4 @@ Aiming to sort the shuttle bus stops by estimated crowd size
 https://bus-stop-priority.onrender.com
 
 ## Author & AI Acknowledgment
-AI was only used to gain understanding of how certain functions worked. https://www.geeksforgeeks.org/dsa/merge-sort/ was the main source used.
+AI was used to gain understanding of how certain functions worked and how to use gradio, as well as for debugging. https://www.geeksforgeeks.org/dsa/merge-sort/ was the main external source used outside of AI.
