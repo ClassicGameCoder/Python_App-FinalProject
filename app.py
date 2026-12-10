@@ -73,7 +73,7 @@ demo = gr.Interface(
         headers=["Bus Station Name", "Estimated Crowd Size"],
         datatype=["str", "number"],
         type="array",
-        row_count=4,
+        row_count=10,
         col_count=(2, "fixed"),
     ),
     outputs=gr.JSON(label="Sorted Dictionary"),
