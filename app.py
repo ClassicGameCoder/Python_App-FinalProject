@@ -2,3 +2,56 @@
 #Check input validity first
 #Work on the algorithm
 #If stuck reach out for help and ask prof
+
+import gradio
+import os
+
+def merging(thelist, left, mid, right):
+  pointer1 = mid - left + 1
+  pointer2 = right - mid
+
+  tempLeftList = [0] * pointer1
+  tempRightList = [0] * pointer2
+
+  for i in range(pointer1):
+    tempLeftList[i] = thelist[left + i]
+  for j in range(pointer2):
+    tempRightList[j] = thelist[mid + j + 1]
+
+  counter1 = 0
+  counter2 = 0
+  current = left
+
+  while counter1 < pointer1 and counter2 < pointer2:
+    if tempLeftList[counter1] >= tempRightList[counter2]:
+      thelist[current] = tempLeftList[counter1]
+      counter1 += 1
+    else:
+      thelist[current] = tempRightList[counter2]
+      counter2 += 1
+    current += 1
+
+  while counter1 < pointer1:
+    thelist[current] = tempLeftList[counter1]
+    counter1 += 1
+    current += 1
+    
+  while counter2 < pointer2:
+    thelist[current] = tempRightList[counter2]
+    counter2 += 1
+    current += 1
+
+
+def mergeSort(arr, left, right):
+    if left < right:
+        mid = (left + right) // 2
+
+        mergeSort(arr, left, mid)
+        mergeSort(arr, mid + 1, right)
+        merging(arr, left, mid, right)
+
+
+demo.launch(
+server_name="0.0.0.0",
+server_port=int(os.environ.get("PORT", 7860))
+)
