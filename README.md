@@ -3,6 +3,7 @@
 Aiming to sort the shuttle bus stops by estimated crowd size
 
 ## Demo video/gif/screenshot of test
+<img width="1920" height="930" alt="Gradio - Google Chrome 2026-12-09 11_59_55 PM" src="https://github.com/user-attachments/assets/71e1195a-81cc-46ea-837d-54dcf6c7f26a" />
 
 
 ## Problem Breakdown & Computational Thinking
