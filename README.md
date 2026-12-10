@@ -15,9 +15,9 @@ Aiming to sort the shuttle bus stops by estimated crowd size
 
 
 ### Steps to Run
-Divide list by 2 until 1 element remains
-Take 2 adjacent lists and merge so that smallest elements are at the end of the new list. Continue until all are one
-Print output and show process in an animation
+1. Divide list by 2 until 1 element remains
+2. Take 2 adjacent lists and merge so that smallest elements are at the end of the new list. Continue until all are one
+3. Print output and show process in an animation
 
 ## Render Link
 
