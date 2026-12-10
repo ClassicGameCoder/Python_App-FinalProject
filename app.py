@@ -77,7 +77,6 @@ demo = gr.Interface(
         col_count=(2, "fixed"),
     ),
     outputs=gr.Dataframe(
-      label="Sorted from most to least crowded",
       headers=["Bus Station Name", "Estimated Crowd Size"],
       examples=[],
 )
