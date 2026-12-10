@@ -1,4 +1,4 @@
-import gradio
+import gradio as gr
 import os
 
 def merging(thelist, left, mid, right):
@@ -18,7 +18,7 @@ def merging(thelist, left, mid, right):
   current = left
 
   while counter1 < pointer1 and counter2 < pointer2:
-    if tempLeftList[counter1] >= tempRightList[counter2]:
+    if tempLeftList[counter1][1] >= tempRightList[counter2][1]:
       thelist[current] = tempLeftList[counter1]
       counter1 += 1
     else:
@@ -57,8 +57,18 @@ def check_input(input):
     if not str(station).strip() or pop is None:
       continue
 
+    bus_stations[str(station).strip()] = pop
+
+  if len(bus_stations) == 0:
+    return {"Error": "No input was given"}
+
+  items_list = list(bus_stations.items())
+  sorted_items = mergeSort(items_list, 0, len(items_list) - 1)
+
+  return dict(sorted_items)
+
 demo = gr.Interface(
-  fn=process_dataframe,
+  fn=check_input,
     inputs=gr.Dataframe(
         headers=["Bus Station Name", "Estimated Crowd Size"],
         datatype=["str", "number"],
