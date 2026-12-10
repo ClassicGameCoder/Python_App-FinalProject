@@ -1,2 +1,26 @@
 # Python_App-FinalProject
-Creating an app to sort a list of bus stops via their estimated crowdiness using the Mergesort Algorithm to determine the priority of where the buses should go.
+## MergeSorting Algorithm
+Aiming to sort the shuttle bus stops by estimated crowd size
+
+## Demo video/gif/screenshot of test
+
+
+## Problem Breakdown & Computational Thinking
+- Decomposition: first design a system to organize all the elements provided in descending order (greatest to smallest), then output an animation to show the process as well as the result
+- Pattern Recognition: split the provided list by two to form new temporary arrays until only one item is stored in each.
+- Abstraction: location of the stops can be ignored, stop names simply follow the number it is attached to.
+- Algorithm: Use mergesort logic to allow the app to visualize, solve, and display results.
+
+### Flowchart
+
+
+### Steps to Run
+Divide list by 2 until 1 element remains
+Take 2 adjacent lists and merge so that smallest elements are at the end of the new list. Continue until all are one
+Print output and show process in an animation
+
+## Render Link
+
+
+## Author & AI Acknowledgment
+AI was only used to gain understanding of how certain functions worked. https://www.geeksforgeeks.org/dsa/merge-sort/ was the main source used.
