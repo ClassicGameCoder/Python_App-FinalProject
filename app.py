@@ -60,7 +60,7 @@ def check_input(input):
 demo = gr.Interface(
   fn=process_dataframe,
     inputs=gr.Dataframe(
-        headers=["Word", "Number"],
+        headers=["Bus Station Name", "Estimated Crowd Size"],
         datatype=["str", "number"],
         type="array",
         row_count=4,
