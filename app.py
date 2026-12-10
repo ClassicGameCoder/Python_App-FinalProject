@@ -76,7 +76,7 @@ demo = gr.Interface(
         row_count=10,
         col_count=(2, "fixed"),
     ),
-    outputs=gr.JSON(label="Sorted Bus Stations By Crowdiness"),
+    outputs=gr.Dataframe(label="Sorted Bus Stations By Crowdiness"),
     examples=[
         
     ],
